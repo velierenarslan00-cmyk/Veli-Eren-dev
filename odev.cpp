@@ -6,9 +6,9 @@ main()
 
 
     int sayi1 ,sayi2, toplam, asal,i ,v;
-    printf("birinci sayiyý giriniz:");
+    printf("birinci sayiyi gýriniz:");
     scanf("%d", &sayi1);
-    printf("ikinci sayiyý giriniz:");
+    printf("ikinci sayiyi giriniz:");
     scanf("%d", &sayi2);
 
      if (sayi1 > sayi2) 
@@ -18,13 +18,13 @@ main()
         sayi2 = temp;
     }
     for (i = sayi1 + 1; i < sayi2; i++) {
-        if (i < 2) 
+        if (i < 2) continue;
 
         asal = 1;
-        for (v = 2; v <= i / 2; v++) {
+        for (v = 2;  v<= i / 2; v++) {
             if (i % v == 0) {
                 asal = 0;
-                
+                break;
             }
         }
 
@@ -34,8 +34,8 @@ main()
         }
     }
 
-    printf("\nAsal sayi  ttoplami: %d\n", toplam);
+    printf("\nAsal sayilarýn toplami: %d\n", toplam);
 
     getch();
+    
 }
-
